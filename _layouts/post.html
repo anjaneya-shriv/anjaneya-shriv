@@ -10,11 +10,15 @@ layout: default
   </header>
   <div class="post-body">{{ content }}</div>
   {% if page.pdf %}
-  <div class="pdf-panel">
-    <h2>My interpretation</h2>
-    <p>Read the full write-up as a PDF.</p>
-    <a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open PDF ↗</a>
-  </div>
+  <section class="pdf-panel" aria-labelledby="pdf-heading">
+    <div class="pdf-panel-header">
+      <h2 id="pdf-heading">My annotated interpretation</h2>
+      <a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open full-size PDF ↗</a>
+    </div>
+    <object class="pdf-viewer" data="{{ page.pdf | relative_url }}#view=FitH" type="application/pdf" aria-label="{{ page.title | escape }} annotated PDF">
+      <p>Your browser cannot display this PDF here. <a href="{{ page.pdf | relative_url }}">Open the PDF</a>.</p>
+    </object>
+  </section>
   {% endif %}
   <a class="back-link bottom-link" href="{{ '/blog/' | relative_url }}">← Back to blog posts</a>
 </div>
