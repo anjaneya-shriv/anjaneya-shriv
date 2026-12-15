@@ -1,0 +1,8 @@
+---
+title: Blog posts
+nav: blog
+---
+<h1>Blog posts</h1><p class="lede">Notes on machine learning, implementation, and reading papers.</p>
+{% for post in site.posts %}
+<div class="entry"><p class="date">{{ post.date | date: '%d %B %Y' }}</p><a class="entry-title" href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.description }}</p></div>
+{% endfor %}
