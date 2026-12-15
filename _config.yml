@@ -1,0 +1,12 @@
+title: Anjaneya Shrivastava
+description: Machine learning projects and paper notes from a student at Manipal.
+url: https://anjaneya-shriv.github.io
+baseurl: ""
+markdown: kramdown
+permalink: /blog/:title/
+exclude: [README.md, Gemfile, Gemfile.lock, portfolio-preview.html, anjaneya-portfolio.zip]
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
