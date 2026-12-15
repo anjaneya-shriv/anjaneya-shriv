@@ -4,23 +4,10 @@ nav: blog
 ---
 <h1>Blog posts</h1><p class="lede">Notes on machine learning, implementation, and reading papers.</p>
 {% for post in site.posts %}
-<div class="entry"><p class="date">{{ post.date | date: '%d %B %Y' }}</p><a class="entry-title" href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.description }}</p></div>
+<article class="post-preview">
+  <p class="date">{{ post.date | date: '%d %B %Y' }}{% if post.category %} · {{ post.category }}{% endif %}</p>
+  <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+  <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 35 }}</p>
+  <a class="read-more" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title | escape }}">Read post →</a>
+</article>
 {% endfor %}
-
----
-title: My first ResNet notes
-nav: blog
-description: What I understood about residual connections.
----
-
-## The problem
-
-Write your explanation here.
-
-## What I understood
-
-A residual block adds its input to the output of its learned layers.
-
-## Questions I still have
-
-- Why does this help deeper networks train?

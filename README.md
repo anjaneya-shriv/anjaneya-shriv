@@ -21,3 +21,25 @@ description: A short description
 Edit index.md for the bio and projects/index.md for projects. The initials are a placeholder for a future profile photo.
 
 This repository is a project site. Its URL is https://anjaneya-shriv.github.io/anjaneya-shriv/ and `_config.yml` uses `baseurl: "/anjaneya-shriv"`.
+
+## Paper write-ups and PDFs
+
+Put a PDF in `assets/papers/`, such as `assets/papers/resnet-interpretation.pdf`. Create a post in `_posts/` with a date-prefixed filename, for example `2026-12-15-resnet-notes.md`:
+
+```md
+---
+title: Understanding ResNet
+nav: blog
+category: Paper notes
+description: My explanation of residual connections and the degradation problem.
+pdf: /assets/papers/resnet-interpretation.pdf
+---
+
+Write an introduction here. Add headings, images, links and code as normal Markdown.
+
+## What I learned
+
+My explanation goes here.
+```
+
+The post appears as a preview in the blog index. Clicking it opens a reading page with the PDF link. Omit `pdf:` until the file exists. The PDF URL uses `relative_url` so it works at this repository's project-site address.
