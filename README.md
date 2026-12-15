@@ -19,3 +19,5 @@ description: A short description
 ```
 
 Edit index.md for the bio and projects/index.md for projects. The initials are a placeholder for a future profile photo.
+
+This repository is a project site. Its URL is https://anjaneya-shriv.github.io/anjaneya-shriv/ and `_config.yml` uses `baseurl: "/anjaneya-shriv"`.
