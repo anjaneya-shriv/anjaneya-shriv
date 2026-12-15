@@ -6,3 +6,21 @@ nav: blog
 {% for post in site.posts %}
 <div class="entry"><p class="date">{{ post.date | date: '%d %B %Y' }}</p><a class="entry-title" href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.description }}</p></div>
 {% endfor %}
+
+---
+title: My first ResNet notes
+nav: blog
+description: What I understood about residual connections.
+---
+
+## The problem
+
+Write your explanation here.
+
+## What I understood
+
+A residual block adds its input to the output of its learned layers.
+
+## Questions I still have
+
+- Why does this help deeper networks train?
